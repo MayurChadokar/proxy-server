@@ -7,9 +7,9 @@ const morgan = require('morgan');
 const app = express();
 const PORT = process.env.PORT || 3000;
 // Fallback base URL if not provided in environment
-const PYTHON_BASE_URL = process.env.PYTHON_BASE_URL || 'http://66.116.224.207:8000';
+const PYTHON_BASE_URL = process.env.PYTHON_BASE_URL || 'http://66.116.224.207:8000' || 'https://app.anandjewels.com';
 // Streamlit / AI service base URL (port 8501)
-const PYTHON_STREAMLIT_URL = process.env.PYTHON_STREAMLIT_URL || 'http://66.116.224.207:8501';
+const PYTHON_STREAMLIT_URL = process.env.PYTHON_STREAMLIT_URL || 'http://66.116.224.207:8501' || 'https://cre.anandjewels.com' ;
 
 // Middleware
 const allowedOrigins = [
