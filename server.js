@@ -18,7 +18,8 @@ const allowedOrigins = [
     'https://anand-jwelers-catlog-website.vercel.app',
     'http://localhost:3000',
     'http://localhost:4200',
-    'http://localhost:5173'
+    'http://localhost:5173',
+    'https://dev.anandjewels.syscraftonline.net'
 ];
 
 app.use(cors({
